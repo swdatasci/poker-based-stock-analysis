@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/README.md
+!/render.py
+!/journal.css
+!/hands.json
+!/check.py
